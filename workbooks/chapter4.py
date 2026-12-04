@@ -21,3 +21,10 @@ can_edit = signed_in and user_id == author_id
 print(can_edit)
 print(not signed_in)
 
+image_path = None
+if image_path is None:
+    print("No image")
+title = ""
+if not title:
+    print("Blank title")
+print(image_path == title)
